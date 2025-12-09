@@ -14046,7 +14046,7 @@
 						"watch" : 0
 					}
 ,
-					"text" : "node.script rhythmvae.js @autostart 1"
+					"text" : "node.script ../node_content/rhythmvae.js @autostart 1"
 				}
 
 			}
